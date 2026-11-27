@@ -9119,7 +9119,7 @@ window.addEventListener("DOMContentLoaded", () => {
 .eh-mualliflik{position:fixed;right:8px;bottom:6px;z-index:2147483000;font:11px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;
   color:#fff;background:rgba(20,22,26,.55);padding:3px 8px;border-radius:999px;text-decoration:none;opacity:.7;
   -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-.eh-mualliflik:hover{opacity:1}
+.eh-mualliflik:hover,.eh-mualliflik:focus{opacity:1;text-decoration:underline}
 .eh-ogoh{position:fixed;inset:0;z-index:2147483646;background:#141517;color:#e8e8e6;display:flex;align-items:center;
   justify-content:center;text-align:center;padding:24px;font:16px/1.6 system-ui,sans-serif}
 .eh-ogoh a{color:#7fb2f0}
@@ -9155,10 +9155,8 @@ window.addEventListener("DOMContentLoaded", () => {
     var a = document.createElement("a");
     a.className = "eh-mualliflik";
     a.href = "https://eduhakimov.github.io/";
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.title = "Muallif: " + MUALLIF + ". Barcha huquqlar himoyalangan.";
-    a.textContent = "\u00a9 2026 Hakimov B.M.";
+    a.title = "Muallif: " + MUALLIF + ". Barcha huquqlar himoyalangan. Bosh sahifaga qaytish: eduhakimov.github.io";
+    a.textContent = "\u00a9 2026 Hakimov B.M. \u00b7 Bosh sahifa";
     document.body.appendChild(a);
   }
   if (document.body) { qur(); } else { document.addEventListener("DOMContentLoaded", qur); }
