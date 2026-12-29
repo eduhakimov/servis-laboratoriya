@@ -2,7 +2,7 @@
 
 Kompyuter qurilmalari va ularga xizmat ko'rsatishni o'rgatadigan interaktiv o'quv platformasi: olti bo'lim, uch darajali darslar, 480 dan ortiq qurilmadan iborat 3D atlas, mashqlar va nosozlik topish trenajyori.
 
-**Ilovani ochish:** https://eduhakimov.github.io/servis-laboratoriya/
+**Ilovani ochish:** https://eduhakimov.uz/servis-laboratoriya/
 
 Bitta HTML fayldan iborat: o'rnatish va server talab qilinmaydi, brauzerda ishlaydi.
 
